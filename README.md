@@ -52,7 +52,7 @@ set PHOTOSHOP_PATH=C:\Program Files\Adobe\Adobe Photoshop 2024\Photoshop.exe
     "photoshop": {
       "command": "node",
       "args": [
-        "G:\\WorkSpace\\sszgh5\\client_core\\photoshop-mcp-server\\index.js"
+        "YourPath\\photoshop-mcp-server\\index.js"
       ],
       "env": {
         "PHOTOSHOP_PATH": "C:\\Program Files\\Adobe\\Adobe Photoshop 2024\\Photoshop.exe"
