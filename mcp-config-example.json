@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "photoshop": {
+      "command": "node",
+      "args": [
+        "G:\\WorkSpace\\MCP\\photoshop-mcp-server\\index.js"
+      ],
+      "env": {
+        "PHOTOSHOP_PATH": "C:\\Program Files\\Adobe\\Adobe Photoshop 2024\\Photoshop.exe"
+      },
+      "description": "Photoshop MCP服务器 - 通过ExtendScript API控制Adobe Photoshop"
+    }
+  }
+}
+

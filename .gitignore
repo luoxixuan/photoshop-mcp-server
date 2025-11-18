@@ -1,0 +1,6 @@
+node_modules/
+communication/
+ps_scripts/temp_*.jsx
+*.log
+.DS_Store
+
